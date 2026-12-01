@@ -1,0 +1,13 @@
+#mini calculator
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+print("Addition (+):", a + b)
+print("Subtraction (-):", a - b)
+print("Multiplication (*):", a * b)
+if b != 0:
+    print("Division (/):", a / b)
+    print("Modulus (%):", a % b)
+    print("Floor division (//):", a // b)
+else:
+    print("Division, modulus and floor division are not possible with zero.")
+    print("Power (**):", a ** b)
